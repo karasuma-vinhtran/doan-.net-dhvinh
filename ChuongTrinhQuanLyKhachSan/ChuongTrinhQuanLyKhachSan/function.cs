@@ -20,7 +20,7 @@ namespace ChuongTrinhQuanLyKhachSan
 			return con;
         }
 
-        public DataSet getData(String query) // get data from DATABASE
+        public DataSet getData(String query)
         {
             SqlConnection con = getConnection();
             SqlCommand cmd = new SqlCommand();
@@ -32,7 +32,7 @@ namespace ChuongTrinhQuanLyKhachSan
             return ds;
         }
 
-        public void setData(String query, String message)  // Insertion Deletetion Updatation
+        public void setData(String query, String message)
         {
             SqlConnection con = getConnection();
             SqlCommand cmd = new SqlCommand();
@@ -45,6 +45,34 @@ namespace ChuongTrinhQuanLyKhachSan
             MessageBox.Show(message, "Thành Công", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
+        public void updateData(DataTable dt, string selectQuery)
+        {
+            using (SqlConnection con = getConnection())
+            {
+                SqlDataAdapter da = new SqlDataAdapter(selectQuery, con);
+                SqlCommandBuilder builder = new SqlCommandBuilder(da);
+                da.Update(dt);
+            }
+        }
+
+        public void updateDataByParam(string query, SqlParameter[] parameters)
+        {
+            using (SqlConnection con = getConnection())
+            {
+                using (SqlCommand cmd = new SqlCommand(query, con))
+                {
+                    if (parameters != null)
+                        cmd.Parameters.AddRange(parameters);
+
+                    con.Open();
+                    int rowsAffected = cmd.ExecuteNonQuery();
+                    con.Close();
+
+                    if (rowsAffected == 0)
+                        MessageBox.Show("Không tìm thấy bản ghi để cập nhật. Kiểm tra lại CID!");
+                }
+            }
+        }
 
         public SqlDataReader getForCombo(String query)
         {

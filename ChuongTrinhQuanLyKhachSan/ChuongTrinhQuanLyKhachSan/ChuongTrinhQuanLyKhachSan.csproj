@@ -38,6 +38,7 @@
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -79,6 +80,18 @@
     <Compile Include="All User Control\UC_Employee.Designer.cs">
       <DependentUpon>UC_Employee.cs</DependentUpon>
     </Compile>
+    <Compile Include="All User Control\UC_RevenueReport.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="All User Control\UC_RevenueReport.Designer.cs">
+      <DependentUpon>UC_RevenueReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="All User Control\UC_RoomStatusReport.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="All User Control\UC_RoomStatusReport.Designer.cs">
+      <DependentUpon>UC_RoomStatusReport.cs</DependentUpon>
+    </Compile>
     <Compile Include="Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -108,6 +121,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="All User Control\UC_Employee.resx">
       <DependentUpon>UC_Employee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="All User Control\UC_RevenueReport.resx">
+      <DependentUpon>UC_RevenueReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="All User Control\UC_RoomStatusReport.resx">
+      <DependentUpon>UC_RoomStatusReport.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Dashboard.resx">
       <DependentUpon>Dashboard.cs</DependentUpon>

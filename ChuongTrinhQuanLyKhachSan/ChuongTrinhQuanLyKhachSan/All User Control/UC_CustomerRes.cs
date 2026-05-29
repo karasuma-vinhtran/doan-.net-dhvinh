@@ -65,12 +65,14 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
                 String national = txtNationality.Text;
                 String gender = txtGender.Text;
                 String dob = txtDob.Text;
+                dob = DateTime.Parse(dob).ToString("yyyy-MM-dd");
                 String idproof = txtIDProof.Text;
                 String address = txtAddress.Text;
                 String checkin = txtCheckin.Text;
+                checkin = DateTime.Parse(checkin).ToString("yyyy-MM-dd");
 
                 query = "insert into customer (cname, mobile, nationality, gender, dob, idproof, address, checkin, roomid) values ('" + name + "'," + mobile + ", '" + national + "','" + gender + "','" + dob + "','" + idproof  + "','" + address + "','" + checkin + "'," + rid + ") update rooms set booked = 'YES' where roomNo = '" + txtRoomNo.Text + "'";
-                fn.setData(query, " Số Phòng " + txtRoomNo.Text + "Đăng ký khách hàng thành công.");
+                fn.setData(query, " Số Phòng " + txtRoomNo.Text + ". Đăng ký khách hàng thành công.");
                 clearAll();
             }  else
             {

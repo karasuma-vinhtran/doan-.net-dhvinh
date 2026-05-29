@@ -45,9 +45,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Century Gothic", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(18, 24);
+            this.label1.Location = new System.Drawing.Point(16, 19);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(543, 43);
+            this.label1.Size = new System.Drawing.Size(449, 37);
             this.label1.TabIndex = 2;
             this.label1.Text = "Thông Tin Chi Tiết Khách Hàng";
             // 
@@ -56,9 +56,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(709, 84);
+            this.label2.Location = new System.Drawing.Point(630, 67);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(105, 30);
+            this.label2.Size = new System.Drawing.Size(89, 25);
             this.label2.TabIndex = 3;
             this.label2.Text = "Tìm Kiếm";
             // 
@@ -76,9 +76,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             "All Customer Details",
             "In Hotel Customer",
             "CheckOut Customer"});
-            this.txtSearchBy.Location = new System.Drawing.Point(714, 128);
+            this.txtSearchBy.Location = new System.Drawing.Point(635, 102);
+            this.txtSearchBy.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtSearchBy.Name = "txtSearchBy";
-            this.txtSearchBy.Size = new System.Drawing.Size(409, 36);
+            this.txtSearchBy.Size = new System.Drawing.Size(364, 36);
             this.txtSearchBy.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtSearchBy.TabIndex = 4;
             this.txtSearchBy.SelectedIndexChanged += new System.EventHandler(this.txtSearchBy_SelectedIndexChanged);
@@ -107,12 +108,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.guna2DataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             this.guna2DataGridView1.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.guna2DataGridView1.Location = new System.Drawing.Point(37, 251);
+            this.guna2DataGridView1.Location = new System.Drawing.Point(33, 201);
+            this.guna2DataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.guna2DataGridView1.Name = "guna2DataGridView1";
             this.guna2DataGridView1.RowHeadersVisible = false;
             this.guna2DataGridView1.RowHeadersWidth = 62;
             this.guna2DataGridView1.RowTemplate.Height = 28;
-            this.guna2DataGridView1.Size = new System.Drawing.Size(1763, 490);
+            this.guna2DataGridView1.Size = new System.Drawing.Size(1567, 392);
             this.guna2DataGridView1.TabIndex = 5;
             this.guna2DataGridView1.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.guna2DataGridView1.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -135,6 +137,7 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.guna2DataGridView1.ThemeStyle.RowsStyle.Height = 28;
             this.guna2DataGridView1.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.guna2DataGridView1.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            this.guna2DataGridView1.CellEndEdit += new System.Windows.Forms.DataGridViewCellEventHandler(this.guna2DataGridView1_CellEndEdit);
             // 
             // guna2Elipse1
             // 
@@ -143,14 +146,15 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             // UC_CustomerDetails
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.guna2DataGridView1);
             this.Controls.Add(this.txtSearchBy);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "UC_CustomerDetails";
-            this.Size = new System.Drawing.Size(1882, 852);
+            this.Size = new System.Drawing.Size(1673, 682);
             ((System.ComponentModel.ISupportInitialize)(this.guna2DataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

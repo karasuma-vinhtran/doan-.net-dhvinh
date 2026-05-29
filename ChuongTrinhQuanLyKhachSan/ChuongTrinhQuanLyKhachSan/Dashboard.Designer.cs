@@ -33,6 +33,8 @@ namespace ChuongTrinhQuanLyKhachSan
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Dashboard));
             this.btnExit = new Guna.UI2.WinForms.Guna2Button();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnRoomStatusReport = new Guna.UI2.WinForms.Guna2Button();
+            this.btnRevenueReport = new Guna.UI2.WinForms.Guna2Button();
             this.btnEmployee = new Guna.UI2.WinForms.Guna2Button();
             this.btnCustomerDetail = new Guna.UI2.WinForms.Guna2Button();
             this.btnCheckOut = new Guna.UI2.WinForms.Guna2Button();
@@ -45,11 +47,16 @@ namespace ChuongTrinhQuanLyKhachSan
             this.guna2Elipse3 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
             this.guna2Elipse4 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
             this.guna2Elipse5 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
+            this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2Panel2 = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2Panel3 = new Guna.UI2.WinForms.Guna2Panel();
             this.uC_Employee1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_Employee();
             this.uC_CustomerDetails1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_CustomerDetails();
             this.uC_CheckOut1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_CheckOut();
             this.uC_CustomerRes1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_CustomerRes();
             this.uC_AddRoom1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_AddRoom();
+            this.uC_RevenueReport1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_RevenueReport();
+            this.uC_RoomStatusReport1 = new ChuongTrinhQuanLyKhachSan.All_User_Control.UC_RoomStatusReport();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
@@ -75,6 +82,11 @@ namespace ChuongTrinhQuanLyKhachSan
             // panel1
             // 
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.panel1.Controls.Add(this.guna2Panel3);
+            this.panel1.Controls.Add(this.guna2Panel2);
+            this.panel1.Controls.Add(this.guna2Panel1);
+            this.panel1.Controls.Add(this.btnRoomStatusReport);
+            this.panel1.Controls.Add(this.btnRevenueReport);
             this.panel1.Controls.Add(this.btnEmployee);
             this.panel1.Controls.Add(this.btnCustomerDetail);
             this.panel1.Controls.Add(this.btnCheckOut);
@@ -85,6 +97,44 @@ namespace ChuongTrinhQuanLyKhachSan
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1569, 105);
             this.panel1.TabIndex = 2;
+            // 
+            // btnRoomStatusReport
+            // 
+            this.btnRoomStatusReport.BorderRadius = 18;
+            this.btnRoomStatusReport.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
+            this.btnRoomStatusReport.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnRoomStatusReport.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnRoomStatusReport.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnRoomStatusReport.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnRoomStatusReport.FillColor = System.Drawing.Color.SlateBlue;
+            this.btnRoomStatusReport.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
+            this.btnRoomStatusReport.ForeColor = System.Drawing.Color.White;
+            this.btnRoomStatusReport.Location = new System.Drawing.Point(169, 4);
+            this.btnRoomStatusReport.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnRoomStatusReport.Name = "btnRoomStatusReport";
+            this.btnRoomStatusReport.Size = new System.Drawing.Size(160, 93);
+            this.btnRoomStatusReport.TabIndex = 6;
+            this.btnRoomStatusReport.Text = "Thống Kê Theo Phòng";
+            this.btnRoomStatusReport.Click += new System.EventHandler(this.btnRoomStatusReport_Click);
+            // 
+            // btnRevenueReport
+            // 
+            this.btnRevenueReport.BorderRadius = 18;
+            this.btnRevenueReport.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
+            this.btnRevenueReport.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnRevenueReport.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnRevenueReport.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnRevenueReport.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnRevenueReport.FillColor = System.Drawing.Color.SlateBlue;
+            this.btnRevenueReport.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
+            this.btnRevenueReport.ForeColor = System.Drawing.Color.White;
+            this.btnRevenueReport.Location = new System.Drawing.Point(1060, 4);
+            this.btnRevenueReport.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnRevenueReport.Name = "btnRevenueReport";
+            this.btnRevenueReport.Size = new System.Drawing.Size(160, 93);
+            this.btnRevenueReport.TabIndex = 5;
+            this.btnRevenueReport.Text = "Thống Kê Doanh Thu";
+            this.btnRevenueReport.Click += new System.EventHandler(this.btnRevenueReport_Click);
             // 
             // btnEmployee
             // 
@@ -97,12 +147,12 @@ namespace ChuongTrinhQuanLyKhachSan
             this.btnEmployee.FillColor = System.Drawing.Color.SlateBlue;
             this.btnEmployee.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.btnEmployee.ForeColor = System.Drawing.Color.White;
-            this.btnEmployee.Location = new System.Drawing.Point(1252, 2);
+            this.btnEmployee.Location = new System.Drawing.Point(705, 4);
             this.btnEmployee.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnEmployee.Name = "btnEmployee";
-            this.btnEmployee.Size = new System.Drawing.Size(252, 93);
+            this.btnEmployee.Size = new System.Drawing.Size(160, 93);
             this.btnEmployee.TabIndex = 4;
-            this.btnEmployee.Text = "Nhân Viên";
+            this.btnEmployee.Text = "Quản Lý Nhân Viên";
             this.btnEmployee.Click += new System.EventHandler(this.btnEmployee_Click);
             // 
             // btnCustomerDetail
@@ -116,10 +166,10 @@ namespace ChuongTrinhQuanLyKhachSan
             this.btnCustomerDetail.FillColor = System.Drawing.Color.SlateBlue;
             this.btnCustomerDetail.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.btnCustomerDetail.ForeColor = System.Drawing.Color.White;
-            this.btnCustomerDetail.Location = new System.Drawing.Point(946, 6);
+            this.btnCustomerDetail.Location = new System.Drawing.Point(519, 4);
             this.btnCustomerDetail.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnCustomerDetail.Name = "btnCustomerDetail";
-            this.btnCustomerDetail.Size = new System.Drawing.Size(252, 93);
+            this.btnCustomerDetail.Size = new System.Drawing.Size(160, 93);
             this.btnCustomerDetail.TabIndex = 3;
             this.btnCustomerDetail.Text = "Chi Tiết Khách Hàng";
             this.btnCustomerDetail.Click += new System.EventHandler(this.btnCustomerDetail_Click);
@@ -135,10 +185,10 @@ namespace ChuongTrinhQuanLyKhachSan
             this.btnCheckOut.FillColor = System.Drawing.Color.SlateBlue;
             this.btnCheckOut.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.btnCheckOut.ForeColor = System.Drawing.Color.White;
-            this.btnCheckOut.Location = new System.Drawing.Point(630, 2);
+            this.btnCheckOut.Location = new System.Drawing.Point(894, 4);
             this.btnCheckOut.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnCheckOut.Name = "btnCheckOut";
-            this.btnCheckOut.Size = new System.Drawing.Size(252, 93);
+            this.btnCheckOut.Size = new System.Drawing.Size(160, 93);
             this.btnCheckOut.TabIndex = 2;
             this.btnCheckOut.Text = "Thanh Toán";
             this.btnCheckOut.Click += new System.EventHandler(this.btnCheckOut_Click);
@@ -154,10 +204,10 @@ namespace ChuongTrinhQuanLyKhachSan
             this.btnCustomerRes.FillColor = System.Drawing.Color.SlateBlue;
             this.btnCustomerRes.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
             this.btnCustomerRes.ForeColor = System.Drawing.Color.White;
-            this.btnCustomerRes.Location = new System.Drawing.Point(330, 2);
+            this.btnCustomerRes.Location = new System.Drawing.Point(353, 4);
             this.btnCustomerRes.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnCustomerRes.Name = "btnCustomerRes";
-            this.btnCustomerRes.Size = new System.Drawing.Size(252, 93);
+            this.btnCustomerRes.Size = new System.Drawing.Size(160, 93);
             this.btnCustomerRes.TabIndex = 1;
             this.btnCustomerRes.Text = "Đăng Ký Khách Hàng";
             this.btnCustomerRes.Click += new System.EventHandler(this.btnCustomerRes_Click);
@@ -173,10 +223,10 @@ namespace ChuongTrinhQuanLyKhachSan
             this.btnAddRoom.FillColor = System.Drawing.Color.SlateBlue;
             this.btnAddRoom.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.btnAddRoom.ForeColor = System.Drawing.Color.White;
-            this.btnAddRoom.Location = new System.Drawing.Point(28, 2);
+            this.btnAddRoom.Location = new System.Drawing.Point(3, 4);
             this.btnAddRoom.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnAddRoom.Name = "btnAddRoom";
-            this.btnAddRoom.Size = new System.Drawing.Size(252, 93);
+            this.btnAddRoom.Size = new System.Drawing.Size(160, 93);
             this.btnAddRoom.TabIndex = 0;
             this.btnAddRoom.Text = "Thêm Phòng";
             this.btnAddRoom.Click += new System.EventHandler(this.btnAddRoom_Click);
@@ -189,6 +239,8 @@ namespace ChuongTrinhQuanLyKhachSan
             this.panel2.Controls.Add(this.uC_CheckOut1);
             this.panel2.Controls.Add(this.uC_CustomerRes1);
             this.panel2.Controls.Add(this.uC_AddRoom1);
+            this.panel2.Controls.Add(this.uC_RevenueReport1);
+            this.panel2.Controls.Add(this.uC_RoomStatusReport1);
             this.panel2.Location = new System.Drawing.Point(11, 127);
             this.panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel2.Name = "panel2";
@@ -197,7 +249,7 @@ namespace ChuongTrinhQuanLyKhachSan
             // 
             // PanelMoving
             // 
-            this.PanelMoving.BackColor = System.Drawing.Color.Aqua;
+            this.PanelMoving.BackColor = System.Drawing.Color.Transparent;
             this.PanelMoving.Location = new System.Drawing.Point(93, 117);
             this.PanelMoving.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.PanelMoving.Name = "PanelMoving";
@@ -223,6 +275,33 @@ namespace ChuongTrinhQuanLyKhachSan
             // guna2Elipse5
             // 
             this.guna2Elipse5.TargetControl = this;
+            // 
+            // guna2Panel1
+            // 
+            this.guna2Panel1.BackColor = System.Drawing.Color.White;
+            this.guna2Panel1.Location = new System.Drawing.Point(340, 13);
+            this.guna2Panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.guna2Panel1.Name = "guna2Panel1";
+            this.guna2Panel1.Size = new System.Drawing.Size(5, 81);
+            this.guna2Panel1.TabIndex = 5;
+            // 
+            // guna2Panel2
+            // 
+            this.guna2Panel2.BackColor = System.Drawing.Color.White;
+            this.guna2Panel2.Location = new System.Drawing.Point(690, 13);
+            this.guna2Panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.guna2Panel2.Name = "guna2Panel2";
+            this.guna2Panel2.Size = new System.Drawing.Size(5, 81);
+            this.guna2Panel2.TabIndex = 5;
+            // 
+            // guna2Panel3
+            // 
+            this.guna2Panel3.BackColor = System.Drawing.Color.White;
+            this.guna2Panel3.Location = new System.Drawing.Point(876, 13);
+            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.guna2Panel3.Name = "guna2Panel3";
+            this.guna2Panel3.Size = new System.Drawing.Size(5, 81);
+            this.guna2Panel3.TabIndex = 5;
             // 
             // uC_Employee1
             // 
@@ -269,12 +348,30 @@ namespace ChuongTrinhQuanLyKhachSan
             this.uC_AddRoom1.Size = new System.Drawing.Size(1673, 682);
             this.uC_AddRoom1.TabIndex = 0;
             // 
+            // uC_RevenueReport1
+            // 
+            this.uC_RevenueReport1.BackColor = System.Drawing.Color.White;
+            this.uC_RevenueReport1.Location = new System.Drawing.Point(0, 0);
+            this.uC_RevenueReport1.Name = "uC_RevenueReport1";
+            this.uC_RevenueReport1.Size = new System.Drawing.Size(1673, 682);
+            this.uC_RevenueReport1.TabIndex = 5;
+            // 
+            // uC_RoomStatusReport1
+            // 
+            this.uC_RoomStatusReport1.BackColor = System.Drawing.Color.White;
+            this.uC_RoomStatusReport1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.uC_RoomStatusReport1.Location = new System.Drawing.Point(0, 0);
+            this.uC_RoomStatusReport1.Name = "uC_RoomStatusReport1";
+            this.uC_RoomStatusReport1.Size = new System.Drawing.Size(1671, 680);
+            this.uC_RoomStatusReport1.TabIndex = 6;
+            // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.AutoSize = true;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(112)))), ((int)(((byte)(255)))));
-            this.ClientSize = new System.Drawing.Size(1695, 882);
+            this.ClientSize = new System.Drawing.Size(1642, 882);
             this.Controls.Add(this.PanelMoving);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
@@ -313,5 +410,12 @@ namespace ChuongTrinhQuanLyKhachSan
         private All_User_Control.UC_CustomerDetails uC_CustomerDetails1;
         private Guna.UI2.WinForms.Guna2Elipse guna2Elipse5;
         private All_User_Control.UC_Employee uC_Employee1;
+        private Guna.UI2.WinForms.Guna2Button btnRevenueReport;
+        private All_User_Control.UC_RevenueReport uC_RevenueReport1;
+        private Guna.UI2.WinForms.Guna2Button btnRoomStatusReport;
+        private All_User_Control.UC_RoomStatusReport uC_RoomStatusReport1;
+        private Guna.UI2.WinForms.Guna2Panel guna2Panel1;
+        private Guna.UI2.WinForms.Guna2Panel guna2Panel3;
+        private Guna.UI2.WinForms.Guna2Panel guna2Panel2;
     }
 }

@@ -67,9 +67,9 @@ namespace ChuongTrinhQuanLyKhachSan
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaption;
             this.label3.Location = new System.Drawing.Point(258, 394);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(427, 21);
+            this.label3.Size = new System.Drawing.Size(441, 21);
             this.label3.TabIndex = 7;
-            this.label3.Text = "*Bạn sẽ chấp nhận các điều khỉa và điệu kiện của chúng tôi.";
+            this.label3.Text = "*Bạn sẽ chấp nhận các điều khoản và điệu kiện của chúng tôi.";
             // 
             // labelError
             // 

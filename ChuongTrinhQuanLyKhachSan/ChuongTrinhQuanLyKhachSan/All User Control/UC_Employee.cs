@@ -52,7 +52,6 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
                 query = "insert into employee (ename, mobile, gender, emailid, username, pass) values ('" + name + "', " + mobile + ", '" + gender + "','" + email + "','" + username + "','" + pass + "')";
                 fn.setData(query, "Đăng Ký Nhân Viên Thành Công!!");
 
-
                 clearAll();
                 getMaxID();
             }
@@ -80,11 +79,51 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             }
         }
 
+        private void guna2DataGridView1_CellEndEdit(object sender, DataGridViewCellEventArgs e)
+        {
+            guna2DataGridView1.CommitEdit(DataGridViewDataErrorContexts.Commit);
+            guna2DataGridView1.EndEdit();
+
+            CurrencyManager cm =
+                (CurrencyManager)BindingContext[guna2DataGridView1.DataSource];
+
+            cm.EndCurrentEdit();
+
+            DataTable dt = (DataTable)guna2DataGridView1.DataSource;
+
+            fn.updateData(dt, "select * from employee");
+        }
+
+        private void guna2DataGridView2_CellEndEdit(object sender, DataGridViewCellEventArgs e)
+        {
+            guna2DataGridView2.CommitEdit(DataGridViewDataErrorContexts.Commit);
+            guna2DataGridView2.EndEdit();
+
+            CurrencyManager cm =
+                (CurrencyManager)BindingContext[guna2DataGridView2.DataSource];
+
+            cm.EndCurrentEdit();
+
+            DataTable dt = (DataTable)guna2DataGridView2.DataSource;
+
+            fn.updateData(dt, "select * from employee");
+        }
+
         public void setEmployee(DataGridView dgv)
         {
             query = "select * from employee";
             DataSet ds = fn.getData(query);
             dgv.DataSource = ds.Tables[0];
+
+            dgv.Columns["eid"].HeaderText = "Mã nhân viên";
+            dgv.Columns["ename"].HeaderText = "Tên nhân viên";
+            dgv.Columns["mobile"].HeaderText = "Số điện thoại";
+            dgv.Columns["gender"].HeaderText = "Giới tính";
+            dgv.Columns["emailid"].HeaderText = "Email";
+            dgv.Columns["username"].HeaderText = "Tên đăng nhập";
+            dgv.Columns["pass"].HeaderText = "Mật khẩu";
+
+            dgv.ColumnHeadersHeight = 35;
         }
 
         private void btnDelete_Click(object sender, EventArgs e)

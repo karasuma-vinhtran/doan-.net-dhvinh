@@ -1,4 +1,5 @@
-﻿using System;
+﻿using ChuongTrinhQuanLyKhachSan.All_User_Control;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,14 +8,23 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace ChuongTrinhQuanLyKhachSan
 {
     public partial class Dashboard : Form
     {
-        public Dashboard()
+        private string _role;
+        private string _id;
+        private string _username;
+        private string _password;
+        public Dashboard(string role, string id, string username, string password)
         {
             InitializeComponent();
+            _role = role;
+            _id = id;
+            _username = username;
+            _password = password;
         }
 
         private void btnExit_Click(object sender, EventArgs e)
@@ -29,6 +39,9 @@ namespace ChuongTrinhQuanLyKhachSan
             uC_CheckOut1.Visible = false;
             uC_CustomerDetails1.Visible = false;
             uC_Employee1.Visible = false;
+
+            //string result = $"Role: {_role} | Id: {_id} | User: {_username} | Pass: {_password}";
+            //MessageBox.Show(result, "Thông tin nhân viên");
         }
 
         private void Dashboard_Shown(object sender, EventArgs e)
@@ -70,6 +83,18 @@ namespace ChuongTrinhQuanLyKhachSan
             PanelMoving.Left = btnEmployee.Left + 50;
             uC_Employee1.Visible = true;
             uC_Employee1.BringToFront();
+        }
+
+        private void btnRevenueReport_Click(object sender, EventArgs e)
+        {
+            uC_RevenueReport1.Visible = true;
+            uC_RevenueReport1.BringToFront();
+        }
+
+        private void btnRoomStatusReport_Click(object sender, EventArgs e)
+        {
+            uC_RoomStatusReport1.Visible = true;
+            uC_RoomStatusReport1.BringToFront();
         }
     }
 }

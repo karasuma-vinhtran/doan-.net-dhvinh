@@ -67,9 +67,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Century Gothic", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(17, 27);
+            this.label1.Location = new System.Drawing.Point(15, 22);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(396, 43);
+            this.label1.Size = new System.Drawing.Size(329, 37);
             this.label1.TabIndex = 0;
             this.label1.Text = "Đăng Ký Khách Hàng";
             // 
@@ -77,9 +77,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label2.Location = new System.Drawing.Point(52, 116);
+            this.label2.Location = new System.Drawing.Point(46, 93);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(44, 28);
+            this.label2.Size = new System.Drawing.Size(37, 23);
             this.label2.TabIndex = 1;
             this.label2.Text = "Tên";
             // 
@@ -95,12 +95,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.guna2TextBox1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.guna2TextBox1.ForeColor = System.Drawing.Color.Black;
             this.guna2TextBox1.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox1.Location = new System.Drawing.Point(57, 160);
+            this.guna2TextBox1.Location = new System.Drawing.Point(51, 128);
+            this.guna2TextBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.guna2TextBox1.Name = "guna2TextBox1";
             this.guna2TextBox1.PasswordChar = '\0';
             this.guna2TextBox1.PlaceholderText = "Enter Name";
             this.guna2TextBox1.SelectedText = "";
-            this.guna2TextBox1.Size = new System.Drawing.Size(504, 72);
+            this.guna2TextBox1.Size = new System.Drawing.Size(448, 58);
             this.guna2TextBox1.TabIndex = 2;
             // 
             // guna2TextBox2
@@ -115,21 +116,22 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.guna2TextBox2.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.guna2TextBox2.ForeColor = System.Drawing.Color.Black;
             this.guna2TextBox2.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox2.Location = new System.Drawing.Point(57, 303);
+            this.guna2TextBox2.Location = new System.Drawing.Point(51, 242);
+            this.guna2TextBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.guna2TextBox2.Name = "guna2TextBox2";
             this.guna2TextBox2.PasswordChar = '\0';
             this.guna2TextBox2.PlaceholderText = "Enter Room No";
             this.guna2TextBox2.SelectedText = "";
-            this.guna2TextBox2.Size = new System.Drawing.Size(504, 72);
+            this.guna2TextBox2.Size = new System.Drawing.Size(448, 58);
             this.guna2TextBox2.TabIndex = 4;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label3.Location = new System.Drawing.Point(52, 260);
+            this.label3.Location = new System.Drawing.Point(46, 208);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(134, 28);
+            this.label3.Size = new System.Drawing.Size(111, 23);
             this.label3.TabIndex = 3;
             this.label3.Text = "Số Điện Thoại";
             // 
@@ -145,12 +147,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtNationality.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtNationality.ForeColor = System.Drawing.Color.Black;
             this.txtNationality.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtNationality.Location = new System.Drawing.Point(57, 458);
+            this.txtNationality.Location = new System.Drawing.Point(51, 366);
+            this.txtNationality.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtNationality.Name = "txtNationality";
             this.txtNationality.PasswordChar = '\0';
             this.txtNationality.PlaceholderText = "Enter Nationnality";
             this.txtNationality.SelectedText = "";
-            this.txtNationality.Size = new System.Drawing.Size(504, 72);
+            this.txtNationality.Size = new System.Drawing.Size(448, 58);
             this.txtNationality.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtNationality.TabIndex = 6;
             // 
@@ -158,9 +161,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label4.Location = new System.Drawing.Point(52, 415);
+            this.label4.Location = new System.Drawing.Point(46, 332);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(100, 28);
+            this.label4.Size = new System.Drawing.Size(82, 23);
             this.label4.TabIndex = 5;
             this.label4.Text = "Quốc Tịch";
             // 
@@ -168,9 +171,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label5.Location = new System.Drawing.Point(52, 575);
+            this.label5.Location = new System.Drawing.Point(46, 460);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(91, 28);
+            this.label5.Size = new System.Drawing.Size(76, 23);
             this.label5.TabIndex = 7;
             this.label5.Text = "Giới Tính";
             // 
@@ -188,9 +191,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             "Male",
             "Female",
             "Other"});
-            this.txtGender.Location = new System.Drawing.Point(57, 621);
+            this.txtGender.Location = new System.Drawing.Point(51, 497);
+            this.txtGender.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtGender.Name = "txtGender";
-            this.txtGender.Size = new System.Drawing.Size(504, 36);
+            this.txtGender.Size = new System.Drawing.Size(448, 36);
             this.txtGender.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtGender.TabIndex = 8;
             // 
@@ -198,23 +202,24 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label6.Location = new System.Drawing.Point(52, 691);
+            this.label6.Location = new System.Drawing.Point(46, 553);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(102, 28);
+            this.label6.Size = new System.Drawing.Size(85, 23);
             this.label6.TabIndex = 9;
             this.label6.Text = "Ngày Sinh";
             // 
             // txtDob
             // 
             this.txtDob.Checked = true;
-            this.txtDob.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(118)))), ((int)(((byte)(221)))));
+            this.txtDob.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(195)))), ((int)(((byte)(185)))), ((int)(((byte)(255)))));
             this.txtDob.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.txtDob.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.txtDob.Location = new System.Drawing.Point(57, 745);
+            this.txtDob.Location = new System.Drawing.Point(51, 596);
+            this.txtDob.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtDob.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.txtDob.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.txtDob.Name = "txtDob";
-            this.txtDob.Size = new System.Drawing.Size(504, 63);
+            this.txtDob.Size = new System.Drawing.Size(448, 50);
             this.txtDob.TabIndex = 10;
             this.txtDob.Value = new System.DateTime(2022, 12, 28, 17, 50, 32, 235);
             // 
@@ -230,21 +235,22 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.guna2TextBox4.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.guna2TextBox4.ForeColor = System.Drawing.Color.Black;
             this.guna2TextBox4.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox4.Location = new System.Drawing.Point(689, 303);
+            this.guna2TextBox4.Location = new System.Drawing.Point(612, 242);
+            this.guna2TextBox4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.guna2TextBox4.Name = "guna2TextBox4";
             this.guna2TextBox4.PasswordChar = '\0';
             this.guna2TextBox4.PlaceholderText = "Enter Address";
             this.guna2TextBox4.SelectedText = "";
-            this.guna2TextBox4.Size = new System.Drawing.Size(504, 72);
+            this.guna2TextBox4.Size = new System.Drawing.Size(448, 58);
             this.guna2TextBox4.TabIndex = 14;
             // 
             // label7
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label7.Location = new System.Drawing.Point(684, 260);
+            this.label7.Location = new System.Drawing.Point(608, 208);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(77, 28);
+            this.label7.Size = new System.Drawing.Size(64, 23);
             this.label7.TabIndex = 13;
             this.label7.Text = "Địa Chỉ";
             // 
@@ -260,35 +266,37 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.guna2TextBox5.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.guna2TextBox5.ForeColor = System.Drawing.Color.Black;
             this.guna2TextBox5.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox5.Location = new System.Drawing.Point(689, 160);
+            this.guna2TextBox5.Location = new System.Drawing.Point(612, 128);
+            this.guna2TextBox5.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.guna2TextBox5.Name = "guna2TextBox5";
             this.guna2TextBox5.PasswordChar = '\0';
             this.guna2TextBox5.PlaceholderText = "Enter ID";
             this.guna2TextBox5.SelectedText = "";
-            this.guna2TextBox5.Size = new System.Drawing.Size(504, 72);
+            this.guna2TextBox5.Size = new System.Drawing.Size(448, 58);
             this.guna2TextBox5.TabIndex = 12;
             // 
             // label8
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label8.Location = new System.Drawing.Point(684, 116);
+            this.label8.Location = new System.Drawing.Point(608, 93);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(139, 28);
+            this.label8.Size = new System.Drawing.Size(118, 23);
             this.label8.TabIndex = 11;
             this.label8.Text = "Mã Định Danh";
             // 
             // txtCheckin
             // 
             this.txtCheckin.Checked = true;
-            this.txtCheckin.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(118)))), ((int)(((byte)(221)))));
+            this.txtCheckin.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(195)))), ((int)(((byte)(185)))), ((int)(((byte)(255)))));
             this.txtCheckin.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.txtCheckin.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.txtCheckin.Location = new System.Drawing.Point(698, 458);
+            this.txtCheckin.Location = new System.Drawing.Point(620, 366);
+            this.txtCheckin.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCheckin.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.txtCheckin.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.txtCheckin.Name = "txtCheckin";
-            this.txtCheckin.Size = new System.Drawing.Size(504, 63);
+            this.txtCheckin.Size = new System.Drawing.Size(448, 50);
             this.txtCheckin.TabIndex = 16;
             this.txtCheckin.Value = new System.DateTime(2022, 12, 28, 17, 50, 32, 235);
             // 
@@ -296,9 +304,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label9.Location = new System.Drawing.Point(693, 405);
+            this.label9.Location = new System.Drawing.Point(616, 324);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(140, 28);
+            this.label9.Size = new System.Drawing.Size(117, 23);
             this.label9.TabIndex = 15;
             this.label9.Text = "Ngày Đăng Ký";
             // 
@@ -316,9 +324,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             "Single",
             "Double",
             "Triple"});
-            this.txtBed.Location = new System.Drawing.Point(1282, 160);
+            this.txtBed.Location = new System.Drawing.Point(1140, 128);
+            this.txtBed.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtBed.Name = "txtBed";
-            this.txtBed.Size = new System.Drawing.Size(504, 36);
+            this.txtBed.Size = new System.Drawing.Size(448, 36);
             this.txtBed.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtBed.TabIndex = 18;
             this.txtBed.SelectedIndexChanged += new System.EventHandler(this.txtBed_SelectedIndexChanged);
@@ -327,9 +336,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label10.Location = new System.Drawing.Point(1277, 114);
+            this.label10.Location = new System.Drawing.Point(1135, 91);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(118, 28);
+            this.label10.Size = new System.Drawing.Size(99, 23);
             this.label10.TabIndex = 17;
             this.label10.Text = "Loại Giường";
             // 
@@ -346,9 +355,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtRoom.Items.AddRange(new object[] {
             "Ac",
             "Non-Ac"});
-            this.txtRoom.Location = new System.Drawing.Point(1282, 303);
+            this.txtRoom.Location = new System.Drawing.Point(1140, 242);
+            this.txtRoom.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtRoom.Name = "txtRoom";
-            this.txtRoom.Size = new System.Drawing.Size(504, 36);
+            this.txtRoom.Size = new System.Drawing.Size(448, 36);
             this.txtRoom.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtRoom.TabIndex = 20;
             this.txtRoom.SelectedIndexChanged += new System.EventHandler(this.txtRoom_SelectedIndexChanged);
@@ -357,9 +367,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label11.Location = new System.Drawing.Point(1277, 257);
+            this.label11.Location = new System.Drawing.Point(1135, 206);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(110, 28);
+            this.label11.Size = new System.Drawing.Size(92, 23);
             this.label11.TabIndex = 19;
             this.label11.Text = "Loại Phòng";
             // 
@@ -373,9 +383,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtRoomNo.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtRoomNo.ForeColor = System.Drawing.Color.Black;
             this.txtRoomNo.ItemHeight = 30;
-            this.txtRoomNo.Location = new System.Drawing.Point(1282, 458);
+            this.txtRoomNo.Location = new System.Drawing.Point(1140, 366);
+            this.txtRoomNo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtRoomNo.Name = "txtRoomNo";
-            this.txtRoomNo.Size = new System.Drawing.Size(504, 36);
+            this.txtRoomNo.Size = new System.Drawing.Size(448, 36);
             this.txtRoomNo.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtRoomNo.TabIndex = 22;
             this.txtRoomNo.SelectedIndexChanged += new System.EventHandler(this.txtRoomNo_SelectedIndexChanged);
@@ -384,9 +395,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label12.Location = new System.Drawing.Point(1277, 412);
+            this.label12.Location = new System.Drawing.Point(1135, 330);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(95, 28);
+            this.label12.Size = new System.Drawing.Size(79, 23);
             this.label12.TabIndex = 21;
             this.label12.Text = "Số Phòng";
             // 
@@ -402,13 +413,14 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtPrice.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtPrice.ForeColor = System.Drawing.Color.Black;
             this.txtPrice.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtPrice.Location = new System.Drawing.Point(1282, 575);
+            this.txtPrice.Location = new System.Drawing.Point(1140, 460);
+            this.txtPrice.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtPrice.Name = "txtPrice";
             this.txtPrice.PasswordChar = '\0';
             this.txtPrice.PlaceholderText = "";
             this.txtPrice.ReadOnly = true;
             this.txtPrice.SelectedText = "";
-            this.txtPrice.Size = new System.Drawing.Size(504, 72);
+            this.txtPrice.Size = new System.Drawing.Size(448, 58);
             this.txtPrice.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtPrice.TabIndex = 24;
             // 
@@ -416,9 +428,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.label13.Location = new System.Drawing.Point(1277, 531);
+            this.label13.Location = new System.Drawing.Point(1135, 425);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(85, 28);
+            this.label13.Size = new System.Drawing.Size(71, 23);
             this.label13.TabIndex = 23;
             this.label13.Text = "Gía Tiền";
             // 
@@ -434,12 +446,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.txtName.ForeColor = System.Drawing.Color.Black;
             this.txtName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtName.Location = new System.Drawing.Point(57, 160);
+            this.txtName.Location = new System.Drawing.Point(51, 128);
+            this.txtName.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtName.Name = "txtName";
             this.txtName.PasswordChar = '\0';
             this.txtName.PlaceholderText = "Enter Name";
             this.txtName.SelectedText = "";
-            this.txtName.Size = new System.Drawing.Size(504, 72);
+            this.txtName.Size = new System.Drawing.Size(448, 58);
             this.txtName.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtName.TabIndex = 2;
             // 
@@ -455,12 +468,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtContact.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtContact.ForeColor = System.Drawing.Color.Black;
             this.txtContact.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtContact.Location = new System.Drawing.Point(57, 303);
+            this.txtContact.Location = new System.Drawing.Point(51, 242);
+            this.txtContact.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtContact.Name = "txtContact";
             this.txtContact.PasswordChar = '\0';
             this.txtContact.PlaceholderText = "Enter Phone Number";
             this.txtContact.SelectedText = "";
-            this.txtContact.Size = new System.Drawing.Size(504, 72);
+            this.txtContact.Size = new System.Drawing.Size(448, 58);
             this.txtContact.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtContact.TabIndex = 4;
             // 
@@ -476,12 +490,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtIDProof.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtIDProof.ForeColor = System.Drawing.Color.Black;
             this.txtIDProof.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtIDProof.Location = new System.Drawing.Point(689, 160);
+            this.txtIDProof.Location = new System.Drawing.Point(612, 128);
+            this.txtIDProof.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtIDProof.Name = "txtIDProof";
             this.txtIDProof.PasswordChar = '\0';
             this.txtIDProof.PlaceholderText = "Enter ID";
             this.txtIDProof.SelectedText = "";
-            this.txtIDProof.Size = new System.Drawing.Size(504, 72);
+            this.txtIDProof.Size = new System.Drawing.Size(448, 58);
             this.txtIDProof.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtIDProof.TabIndex = 12;
             // 
@@ -497,12 +512,13 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.txtAddress.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.txtAddress.ForeColor = System.Drawing.Color.Black;
             this.txtAddress.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtAddress.Location = new System.Drawing.Point(689, 303);
+            this.txtAddress.Location = new System.Drawing.Point(612, 242);
+            this.txtAddress.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtAddress.Name = "txtAddress";
             this.txtAddress.PasswordChar = '\0';
             this.txtAddress.PlaceholderText = "Enter Address";
             this.txtAddress.SelectedText = "";
-            this.txtAddress.Size = new System.Drawing.Size(504, 72);
+            this.txtAddress.Size = new System.Drawing.Size(448, 58);
             this.txtAddress.Style = Guna.UI2.WinForms.Enums.TextBoxStyle.Material;
             this.txtAddress.TabIndex = 14;
             // 
@@ -520,9 +536,10 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.btnAllotCustomer.FillColor = System.Drawing.Color.White;
             this.btnAllotCustomer.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
             this.btnAllotCustomer.ForeColor = System.Drawing.Color.Black;
-            this.btnAllotCustomer.Location = new System.Drawing.Point(1540, 711);
+            this.btnAllotCustomer.Location = new System.Drawing.Point(1369, 569);
+            this.btnAllotCustomer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnAllotCustomer.Name = "btnAllotCustomer";
-            this.btnAllotCustomer.Size = new System.Drawing.Size(237, 73);
+            this.btnAllotCustomer.Size = new System.Drawing.Size(211, 58);
             this.btnAllotCustomer.TabIndex = 25;
             this.btnAllotCustomer.Text = "Thêm Khách Hàng";
             this.btnAllotCustomer.Click += new System.EventHandler(this.btnAllotCustomer_Click);
@@ -534,7 +551,7 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             // 
             // UC_CustomerRes
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.btnAllotCustomer);
             this.Controls.Add(this.txtPrice);
@@ -566,8 +583,9 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             this.Controls.Add(this.guna2TextBox1);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "UC_CustomerRes";
-            this.Size = new System.Drawing.Size(1882, 852);
+            this.Size = new System.Drawing.Size(1673, 682);
             this.Load += new System.EventHandler(this.UC_CustomerRes_Load);
             this.Leave += new System.EventHandler(this.UC_CustomerRes_Leave);
             this.ResumeLayout(false);

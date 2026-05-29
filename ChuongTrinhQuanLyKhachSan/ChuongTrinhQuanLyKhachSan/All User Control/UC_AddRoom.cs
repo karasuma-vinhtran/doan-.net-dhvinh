@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Guna.UI2.WinForms;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -24,6 +25,29 @@ namespace ChuongTrinhQuanLyKhachSan.All_User_Control
             query = "select * from rooms";
             DataSet ds = fn.getData(query);
             DataGridView1.DataSource = ds.Tables[0];
+
+            DataGridView1.Columns["roomid"].HeaderText = "Mã phòng";
+            DataGridView1.Columns["roomNo"].HeaderText = "Số phòng";
+            DataGridView1.Columns["roomType"].HeaderText = "Loại phòng";
+            DataGridView1.Columns["bed"].HeaderText = "Loại giường";
+            DataGridView1.Columns["price"].HeaderText = "Giá tiền";
+            DataGridView1.Columns["booked"].HeaderText = "Đã đặt";
+
+            DataGridView1.ColumnHeadersHeight = 35;
+        }
+
+        private void DataGridView1_CellEndEdit(object sender, DataGridViewCellEventArgs e)
+        {
+            DataGridView1.CommitEdit(DataGridViewDataErrorContexts.Commit);
+            DataGridView1.EndEdit();
+
+            CurrencyManager cm = (CurrencyManager)BindingContext[DataGridView1.DataSource];
+
+            cm.EndCurrentEdit();
+
+            DataTable dt = (DataTable)DataGridView1.DataSource;
+
+            fn.updateData(dt, "select * from rooms");
         }
 
         private void btnAddRoom_Click(object sender, EventArgs e)
